@@ -15,3 +15,11 @@ Exibir os bancos de Dados da instância<br>
 Exibir informações sobre um banco de Dados<br>
 -- É necessário selecionar a base com o comando Use [Nome_da_base]<br>
 -- db.stats();<br>
+
+Exibir informações detalhas sobre o schema de banco de dados e sua coleção<br>
+-- É necessário selecionar a base com o comando Use [Nome_da_base]<br>
+-- db.[loja].[produtos].stats();<br>
+
+
+
+
