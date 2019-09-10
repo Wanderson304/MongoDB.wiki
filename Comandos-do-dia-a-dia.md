@@ -10,7 +10,7 @@ Selecionar uma base de dados da instância<br>
 -- Use [Nome_da_base]
 
 Exibir os bancos de Dados da instância<br>
--- Show dbs;
+-- show dbs;
 
 Exibir informações sobre um banco de Dados<br>
 -- É necessário selecionar a base com o comando Use [Nome_da_base]<br>
@@ -20,6 +20,9 @@ Exibir informações detalhas sobre o schema de banco de dados e sua coleção<b
 -- É necessário selecionar a base com o comando Use [Nome_da_base]<br>
 -- db.[loja].[produtos].stats();<br>
 
+Exibir as coleções de uma banco de dados<br>
+-- show collections<br>
 
-
+Exibir o conteúdo de uma coleção<br>
+-- db.[nome_da_coleção].find()
 
