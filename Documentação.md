@@ -6,8 +6,8 @@ Documentação MongoDB<br>
 [MongoDB Manual](https://docs.mongodb.com/manual/)<br>
 
 Leitura:<br>
-Databases and collections... <br>
-https://docs.mongodb.com/manual/core/databases-and-collections/<br>
+Databases and collections/ views/  <br>
+https://docs.mongodb.com/manual/core/views/<br>
 
 Obs: Reinstale o MongoDB na máquina virtual em x64
 
