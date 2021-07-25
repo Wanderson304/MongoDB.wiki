@@ -3,3 +3,5 @@
 [Regex MongoDB](https://docs.mongodb.com/manual/reference/operator/query/regex/) <br>
 
 **Outros**
+
+[Consultas com filtros em MongoDB - Curso - Aula Grátis #20](https://www.youtube.com/watch?v=60ZOCmvj4uk&list=PLsGmTzb4NxK1XnKoB3lWkBsm5-Mfp-vbb&index=6) <br>
