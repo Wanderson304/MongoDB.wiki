@@ -8,5 +8,9 @@
 [MongoDb: Modelagem de Dados & Design Patterns](https://www.youtube.com/watch?v=V2KXboGZi1c) <br>
 [ Aula 13 - Modelagem em MongoDB](https://www.youtube.com/watch?v=pIU1070yrSg) <br>
 
+[Padrões para modelagem de dados/documentos em MongoDB - Parte 1](https://www.luiztools.com.br/post/padroes-para-modelagem-de-dados-documentos-em-mongodb/) <br>
+[Padrões para modelagem de dados/documentos em MongoDB - Parte 2](https://www.luiztools.com.br/post/padroes-para-modelagem-de-dados-documentos-em-mongodb-2/) <br>
+[Padrões para modelagem de dados/documentos em MongoDB - Parte 3](https://www.luiztools.com.br/post/padroes-para-modelagem-de-dados-documentos-em-mongodb-3/) <br>
+
 **Outros**
 
