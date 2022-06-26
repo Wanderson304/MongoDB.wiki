@@ -2,8 +2,10 @@
 
 [Doc Replicação](https://www.mongodb.com/docs/manual/replication/) <br>
 
-[????]() <br>
-[????]() <br>
+[Conheça como funciona um cluster MongoDB](https://www.youtube.com/watch?v=a4BvIdw9eRc) <br>
+[[AnselmoDBA] - Habilitando cluster em ReplicaSet no MongoDB](https://www.youtube.com/watch?v=auc6GSTILW4) <br>
+[[ MongoDB 6 ] How to Deploy a MongoDB ReplicaSet](https://www.youtube.com/watch?v=Q2lJH156SUQ) <br>
+[]() <br>
 
 **Outros**
 
