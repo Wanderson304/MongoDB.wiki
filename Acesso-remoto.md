@@ -1,3 +1,0 @@
-**Acesso remoto**
-
-[Como configurar o acesso remoto ao MongoDB no Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-configure-remote-access-for-mongodb-on-ubuntu-20-04-pt) <br>
