@@ -4,3 +4,8 @@
 [How To Install MongoDB on CentOS 8](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-centos-8) <br>
 [Como instalar o MongoDB no Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-18-04-pt) <br>
 [How to install MongoDB on Ubuntu 20.04](https://linuxhint.com/install_mongodb_ubuntu_20_04/) <br>
+
+**Desistalação**
+
+[How to uninstall MongoDB from Ubuntu Linux](https://www.mongodb.com/basics/uninstall-mongodb) <br>
+
