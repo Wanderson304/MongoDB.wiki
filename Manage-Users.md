@@ -10,3 +10,4 @@
 
 [GERENCIAMENTO DE USUÁRIOS NO MONGODB](https://nxh101.wordpress.com/2017/02/17/gerenciamento-de-usuarios-no-mongodb/) <br>
 [Habilitando controle de acesso no MongoDB](https://www.linkedin.com/pulse/habilitando-controle-de-acesso-mongodb-tiago-silva/?articleId=6664631903968083968) <br>
+[How to manage users and authentication in MongoDB](https://www.mongodb.com/docs/manual/reference/method/passwordPrompt/) <br>
