@@ -5,7 +5,11 @@
 [Como instalar o MongoDB no Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-18-04-pt) <br>
 [How to install MongoDB on Ubuntu 20.04](https://linuxhint.com/install_mongodb_ubuntu_20_04/) <br>
 
-**Desistalação**
+**Desinstalação**
 
 [How to uninstall MongoDB from Ubuntu Linux](https://www.mongodb.com/basics/uninstall-mongodb) <br>
+
+**Outros**
+
+Comando de diagnostico pós instalação: mongo --eval 'db.runCommand({ connectionStatus: 1 })' <br>
 
