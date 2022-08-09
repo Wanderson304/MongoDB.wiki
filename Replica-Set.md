@@ -1,4 +1,4 @@
-**Replicação**
+**Replica Set**
 
 [Doc Replicação](https://www.mongodb.com/docs/manual/replication/) <br>
 [Doc Replica Set](https://www.mongodb.com/docs/manual/tutorial/deploy-replica-set/) <br>
