@@ -12,6 +12,9 @@ Selecionar uma base de dados da instância<br>
 Exibir os bancos de Dados da instância<br>
 -- show dbs;
 
+Exibir informações do banco em que estar logado
+-- db.status()   [[Precisa estar com um banco selecionado
+
 Exibir informações sobre um banco de Dados<br>
 -- É necessário selecionar a base com o comando Use [Nome_da_base]<br>
 -- db.stats();<br>
