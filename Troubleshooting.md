@@ -1,3 +1,3 @@
 **Troubleshooting** 
 
-Log do mongue de erros: /var/log/syslog
+Log do erros do Linux: /var/log/syslog
