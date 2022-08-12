@@ -6,8 +6,10 @@
 [Mongodup](https://www.youtube.com/watch?v=8CQNKZucV_0) - [[Fala sobre backup em 02:00:00]] <br>
 [mongodump e mongorestore: backup no MongoDB](http://artedosdados.blogspot.com/2013/07/mongodump-e-mongorestore-backup-no.html)<br>
 [How To Use mongodump for MongoDB Backups](https://www.bmc.com/blogs/mongodb-mongodump/) <br>
+[A Shell Script to Backup MongoDB Database](https://tecadmin.net/shell-script-backup-mongodb-database/) <br>
+[How to Backup and Restore MongoDB Database // Shell Script to Backup](https://tecadmin.net/backup-and-restore-mongodb-database/) - [[TOP]] <br>
 
 **Outros**
 
-[]() <br>
+[????]() <br>
 
