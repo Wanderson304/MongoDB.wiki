@@ -3,11 +3,7 @@
 [Doc Adm](https://docs.mongodb.com/manual/administration/) <br>
 [Doc Database tools](https://www.mongodb.com/docs/database-tools/installation/installation/) - [[Ferramentas de administração]]<br>
 
-**Ferramentas de Administração**
-
-[Studio 3T](https://studio3t.com/free/) <br>
-[????]() <br>
-[????]() <br>
+Associado a [Tools](https://github.com/Wanderson304/MongoDB/wiki/Tools/_edit) <br>
 
 **Outros**
 
