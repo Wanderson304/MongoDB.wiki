@@ -8,3 +8,9 @@
 [Consultas MongoDB](http://leandroflora-001-site2.htempurl.com/2019/01/26/consultas-mongodb/) <br>
 [#12 - Consultar Documento no MongoDB](https://felipetoscano.com.br/consultar-documento-no-mongodb/) <br>
 [MongoDB - Documento de consulta](https://www.tutorialspoint.com/mongodb/mongodb_query_document.htm) <br>
+[MongoDB: Realizando Consultas](https://www.devmedia.com.br/mongodb-realizando-consultas/27791) <br>
+[CONSULTAS AVANÇADAS COM MONGODB](https://bognarjunior.wordpress.com/2015/05/18/consultas-avancadas-com-mongodb/) <br>
+
+**Outros**
+
+[????]() <br>
