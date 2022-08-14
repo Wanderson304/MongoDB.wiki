@@ -4,15 +4,53 @@
 
 _Exame: C100DBA_
 
+_Conhecimento requeridos_
+
+- Fundamental database concepts
+- Fundamentals of system programming
+- Basic JavaScript programming
+- Fundamentals of software development
+
 [Detalhe do Exame](https://university.mongodb.com/certification/dba/about) <br>
 [Tópico do Exame](https://university.mongodb.com/certification/dba/about#exam-topics) <br>
+
+**Guia de estudos por tópico requerido:**
+
+01 - [Philosophy & Features](https://university.mongodb.com/exam/guide#philosophy-and-features) <br>
+02 - [CRUD](https://university.mongodb.com/exam/guide#crud) <br>
+03 - [Indexing and Performance](https://university.mongodb.com/exam/guide#indexes) <br>
+04 - [Server Administration](https://university.mongodb.com/exam/guide#application-and-server-administration-dba-only) <br>
+05 - [Application Administration](https://university.mongodb.com/exam/guide#application-and-server-administration-dba-only) <br>
+06 - [Replication](https://university.mongodb.com/exam/guide#replication) <br>
+07 - [Sharding](https://university.mongodb.com/exam/guide#sharding) <br>
+
+============================================================================= <br>
 
 **MongoDB Developer**
 
 _Exame: C100DEV_
 
+_Conhecimento requeridos_
+
+- Fundamental database concepts
+- Fundamentals of system programming
+- Basic JavaScript programming
+- Fundamentals of software development
+
 [Detalhe do Exame](https://university.mongodb.com/certification/developer/about) <br>
 [Tópico do Exame](https://university.mongodb.com/certification/developer/about#exam-topics) <br>
+
+**Guia de estudos por tópico requerido:**
+
+01 - [CRUD](https://university.mongodb.com/exam/guide#crud) <br>
+02 - [Indexing and Performance](https://university.mongodb.com/exam/guide#indexes) <br>
+03 - [Aggregation](https://university.mongodb.com/exam/guide#aggregation-developer-only) <br>
+04 - [Data Modeling](https://university.mongodb.com/exam/guide#data-modeling-developer-only) <br>
+05 - [Replication](https://university.mongodb.com/exam/guide#replication) <br>
+06 - [Sharding](https://university.mongodb.com/exam/guide#sharding) <br>
+
+
+============================================================================= <br>
 
 **Outros**
 
