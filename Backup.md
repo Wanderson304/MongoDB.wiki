@@ -13,6 +13,7 @@
 **Outros**
 
 [MongoDB Backup and Restore](https://www.w3resource.com/mongodb/mongodb-backup-restore.php) <br>
+[Dum e Restore](https://www.udemy.com/course/mongodb-do-basico-ao-avancado-c-mongoose-e-projetos/learn/practice/1302072/instructor-solution#questions) - [[TOP]]<br>
 [How to restore the dump into your running mongodb](https://stackoverflow.com/questions/18931668/how-to-restore-the-dump-into-your-running-mongodb) - [[TOP]] <br>
 [Usando o mongorestore para restaurar backups do MongoDB](https://www.bmc.com/blogs/mongodb-mongorestore/) - [[TOP]]<br>
 
