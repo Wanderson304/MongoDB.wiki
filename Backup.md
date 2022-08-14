@@ -14,4 +14,5 @@
 
 [MongoDB Backup and Restore](https://www.w3resource.com/mongodb/mongodb-backup-restore.php) <br>
 [How to restore the dump into your running mongodb](https://stackoverflow.com/questions/18931668/how-to-restore-the-dump-into-your-running-mongodb) - [[TOP]] <br>
+[Usando o mongorestore para restaurar backups do MongoDB](https://www.bmc.com/blogs/mongodb-mongorestore/) - [[TOP]]<br>
 
