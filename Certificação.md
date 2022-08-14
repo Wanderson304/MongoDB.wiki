@@ -24,6 +24,8 @@ _Conhecimento requeridos_
 06 - [Replication](https://university.mongodb.com/exam/guide#replication) <br>
 07 - [Sharding](https://university.mongodb.com/exam/guide#sharding) <br>
 
+[[SEGUIR PARA O EXAME]]
+
 ============================================================================= <br>
 
 **MongoDB Developer**
@@ -49,6 +51,7 @@ _Conhecimento requeridos_
 05 - [Replication](https://university.mongodb.com/exam/guide#replication) <br>
 06 - [Sharding](https://university.mongodb.com/exam/guide#sharding) <br>
 
+[[SEGUIR PARA O EXAME]]
 
 ============================================================================= <br>
 
