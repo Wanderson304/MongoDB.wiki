@@ -2,14 +2,14 @@
 
 **MongoDB Database Administrator**
 
-Exame: **C100DBA**
+_Exame: C100DBA_
 
 [Detalhe do Exame](https://university.mongodb.com/certification/dba/about) <br>
 [Tópico do Exame](https://university.mongodb.com/certification/dba/about#exam-topics) <br>
 
 **MongoDB Developer**
 
-Exame: **C100DEV**
+_Exame: C100DEV_
 
 [Detalhe do Exame](https://university.mongodb.com/certification/developer/about) <br>
 [Tópico do Exame](https://university.mongodb.com/certification/developer/about#exam-topics) <br>
