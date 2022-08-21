@@ -10,4 +10,4 @@
 
 **Outro**
 
-[????]() <br>
+[Write Concern](https://www.mongodb.com/docs/manual/reference/write-concern/) <br>
