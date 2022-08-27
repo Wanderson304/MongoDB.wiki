@@ -15,8 +15,11 @@
 
 _Os comandos abaixo usam a base de dados books e a collection books <br>
 
-Contar quantos livors tem 500 Páginas <br>
-[[db.books.find({ pageCount: {$gt: 600}}); ]]
+Selecionar livors que tem mais que 500 Páginas <br>
+[[db.books.find({ pageCount: {$gt: 500}}).count(); ]]
+
+Contar quantos livors tem mais que 500 Páginas <br>
+[[db.books.find({ pageCount: {$gt: 500}}).count(); ]]
 
 Contar quantos itens tem em uma tabela (Conta as linhas) <br>
 [[ db.books.find().count(); ]]
