@@ -18,10 +18,10 @@
 _Os comandos abaixo usam a base de dados books e a collection books <br>
 
 Selecionar livors que tem mais que 500 Páginas <br>
-[[db.books.find({ pageCount: {$gt: 500}}).count(); ]]
+[[ db.books.find({ pageCount: {$gt: 500}}).count(); ]]
 
 Contar quantos livors tem mais que 500 Páginas <br>
-[[db.books.find({ pageCount: {$gt: 500}}).count(); ]]
+[[ db.books.find({ pageCount: {$gt: 500}}).count(); ]]
 
 Contar quantos itens tem em uma tabela (Conta as linhas) <br>
 [[ db.books.find().count(); ]]
@@ -31,5 +31,11 @@ Selecionar todos os livros que tem mais que 300 Pgs e que é da categoria Micros
 
 Selecionar todos os livros que sejam do autor "Bret Updegraff" ou que sejam da categoria "Mobile" (Usando OR)<br> 
 [[ db.books.find({ $or: [{authors: "Bret Updegraff"}, {categories: "Mobile"}]}); ]]
+
+**_Update_**
+
+Mudar o número depages do livro onde o id é igual a 314, para 1000 Pgs. (Usando Update) <br>
+[[ db.books.updateOne({_id: 314}, { $set: { pageCount: 1000 }}); ]]
+
 
 
