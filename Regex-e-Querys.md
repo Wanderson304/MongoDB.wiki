@@ -43,5 +43,8 @@ Atualizar o titulo do livro com _id 20, para "Meu primeiro update" <br>
 Atualizar todos os livros da categoria Java, para o status "UNPUBLISHED". Atualizar vários itens <br>
 [[ db.books.updateMany({ categories: "Java" }, { $set: { status: "UNPUBLISHED" }}); ]]
 
+Adiconar o campo downloads em todos os documentos onde o author é igual a "Vikram Goval" <br>
+[[ db.books.updateMany({ authors: "Vikram Goyal"}, { $set: { downloads: 1000 }}) ]]
+
 
 
