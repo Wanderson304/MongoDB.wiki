@@ -52,6 +52,11 @@ Adicionar a todos os livros o campo "bestseller: true", onde o livro tem mais de
 Substituir todos os campo do item com id=20, por novos dados (faz o replace)<br>
 [[  db.books.replaceOne({ _id: 120 }, { foi: "Substituido"}) ]]
 
-Inserir um dado em um array dentro de um documento. O comando abaixo inserir PHP dentro do array categories, do documento onde o _id = 201 [Saiba mais](https://www.udemy.com/course/mongodb-do-basico-ao-avancado-c-mongoose-e-projetos/learn/lecture/26467308#questions) <br>
+Inserir/atualizar um dado em um array dentro de um documento. O comando abaixo inserir PHP dentro do array categories, do documento onde o _id = 201 [Saiba mais](https://www.udemy.com/course/mongodb-do-basico-ao-avancado-c-mongoose-e-projetos/learn/lecture/26467308#questions) <br>
 [[  db.books.updateOne({_id: 201}, { $push: { categories: "PHP"}}) ]] 
+
+Inserir/atualizar o campo atualizado:true, em todos os documentos da coleção (Usando UPDATE sem WHERE) <br>
+Se não realizar o filtro no primeiro par de chaves significa que tudoque estar dentro do segundo par de chaves <br>
+vai ser inserido em todos os documentos da collection <br>
+db.books.updateMany({}, { $set: {atualizado: true } });
 
