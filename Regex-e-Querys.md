@@ -16,9 +16,12 @@
 _Os comandos abaixo usam a base de dados books e a collection books <br>
 
 Contar quantos livors tem 500 Páginas <br>
-[[db.books.find({ pageCount: {$gt: 600}}) ]]
+[[db.books.find({ pageCount: {$gt: 600}}); ]]
 
 Contar quantos itens tem em uma tabela (Conta as linhas) <br>
-[[ db.books.find().count() ]]
+[[ db.books.find().count(); ]]
+
+Selecionar todos os livros que tem mais que 300 Pgs e que é da categoria Microsoft (Usando End) <br>
+[[ db.books.find({ pageCount: {$gt: 300}, categories: "Microsoft"}); ]]
 
 
