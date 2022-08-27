@@ -34,8 +34,11 @@ Selecionar todos os livros que sejam do autor "Bret Updegraff" ou que sejam da c
 
 **_Update_**
 
-Mudar o número depages do livro onde o id é igual a 314, para 1000 Pgs. (Usando Update) <br>
+Atualizar o número de pages do livro onde o id é igual a 314, para 1000 Pgs. (Usando Update) <br>
 [[ db.books.updateOne({_id: 314}, { $set: { pageCount: 1000 }}); ]]
+
+Atualizar o titulo do livro com _id 20, para "Meu primeiro update" <br>
+[[ db.books.updateOne({_id: 20}, { $set: { title: "Meu primeiro update" }}); ]] 
 
 
 
