@@ -46,5 +46,8 @@ Atualizar todos os livros da categoria Java, para o status "UNPUBLISHED". Atuali
 Adiconar o campo downloads em todos os documentos onde o author é igual a "Vikram Goval" <br>
 [[ db.books.updateMany({ authors: "Vikram Goyal"}, { $set: { downloads: 1000 }}) ]]
 
+Adicionar a todos os livros o campo "bestseller: true", onde o livro tem mais de 500 Pgs <br>
+[[ db.books.updateMany({ pageCount: {$gt: 500}}, { $set: { bestseller: true }}) ]]
+
 
 
