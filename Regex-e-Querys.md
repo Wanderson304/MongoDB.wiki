@@ -13,6 +13,8 @@
 
 **Outros**
 
+**_Consultas_**
+
 _Os comandos abaixo usam a base de dados books e a collection books <br>
 
 Selecionar livors que tem mais que 500 Páginas <br>
