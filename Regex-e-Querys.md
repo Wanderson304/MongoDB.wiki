@@ -24,7 +24,10 @@ Contar quantos livors tem mais que 500 Páginas <br>
 Contar quantos itens tem em uma tabela (Conta as linhas) <br>
 [[ db.books.find().count(); ]]
 
-Selecionar todos os livros que tem mais que 300 Pgs e que é da categoria Microsoft (Usando And) <br>
+Selecionar todos os livros que tem mais que 300 Pgs e que é da categoria Microsoft (Usando AND) <br>
 [[ db.books.find({ pageCount: {$gt: 300}, categories: "Microsoft"}); ]]
+
+Selecionar todos os livros que sejam do autor "Bret Updegraff" ou que sejam da categoria "Mobile" (Usando OR)<br> 
+[[ db.books.find({ $or: [{authors: "Bret Updegraff"}, {categories: "Mobile"}]}); ]]
 
 
