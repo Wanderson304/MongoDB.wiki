@@ -49,5 +49,6 @@ Adiconar o campo downloads em todos os documentos onde o author é igual a "Vikr
 Adicionar a todos os livros o campo "bestseller: true", onde o livro tem mais de 500 Pgs <br>
 [[ db.books.updateMany({ pageCount: {$gt: 500}}, { $set: { bestseller: true }}) ]]
 
-
+Substituir todos os campo do item com id=20, por novos dados (faz o replace)<br>
+[[  db.books.replaceOne({ _id: 120 }, { foi: "Substituido"}) ]]
 
