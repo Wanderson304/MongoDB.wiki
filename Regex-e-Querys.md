@@ -40,5 +40,8 @@ Atualizar o número de pages do livro onde o id é igual a 314, para 1000 Pgs. (
 Atualizar o titulo do livro com _id 20, para "Meu primeiro update" <br>
 [[ db.books.updateOne({_id: 20}, { $set: { title: "Meu primeiro update" }}); ]] 
 
+Atualizar todos os livros da categoria Java, para o status "UNPUBLISHED". Atualizar vários itens <br>
+[[ db.books.updateMany({ categories: "Java" }, { $set: { status: "UNPUBLISHED" }}); ]]
+
 
 
