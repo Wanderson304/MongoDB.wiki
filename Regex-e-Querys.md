@@ -60,3 +60,7 @@ Se não realizar o filtro no primeiro par de chaves significa que tudoque estar 
 vai ser inserido em todos os documentos da collection <br>
 [[ db.books.updateMany({}, { $set: {atualizado: true } }); ]]
 
+**_Delete_**
+
+[Deletar Itens duplicados](https://stackoverflow.com/questions/14184099/fastest-way-to-remove-duplicate-documents-in-mongodb) <br>
+
