@@ -68,6 +68,11 @@ Deletar/excluir um item usando o id <br>
 [[ db.books.deleteOne({_id: 20}); ]]
 
 Deletar/excluir vários itens. Deletar todos os itens que pertence a categoria Java <br>
-db.books.deleteMany({categories: "Java"});
+[[ db.books.deleteMany({categories: "Java"}); ]]
+
+Deletar/excluir todos os itens de uma collection <br>
+[[ db.books.deleteMany({}); ]]
+
+
 
 
