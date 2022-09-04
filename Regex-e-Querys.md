@@ -64,3 +64,10 @@ vai ser inserido em todos os documentos da collection <br>
 
 [Deletar Itens duplicados](https://stackoverflow.com/questions/14184099/fastest-way-to-remove-duplicate-documents-in-mongodb) <br>
 
+Deletar/excluir um item usando o id <br>
+[[ db.books.deleteOne({_id: 20}); ]]
+
+Deletar/excluir vários itens. Deletar todos os itens que pertence a categoria Java <br>
+db.books.deleteMany({categories: "Java"});
+
+
