@@ -40,8 +40,17 @@ Encontrar um restaurantes onde a nota é igual a 5 <br>
 Encontrar um restaurantes onde a nota é > 5 ou = 5 <br>
 [[ db.restaurantes.findOne({ rating: { $gte: 5 }}) ]] 
 
-selecionar onde o type_of_food seja igual a "Breakfast" e rating >= 3 [[ Usando AND ]] 
+Selecionar onde o type_of_food seja igual a "Breakfast" e rating >= 3 [[ Usando AND ]] 
 db.restaurants.find({ type_of_food: "Breakfast", rating: { $gte: 3}}).pretty()
+
+Conta a quantidade de rating que é <  2 <br>
+[[ db.restaurants.find({rating: { $lt: 2}}).count() ]] 
+
+Conta a quantidade de rating que é < ou =   2 <br>
+[[ db.restaurants.find({rating: { $lte: 2}}).count() ]]
+
+Selecionar os type_of_food (Tipos de comida) que seja um dos: "Pizza" ou "China" [[ Usando IN ]]<br>
+[[ db.restaurants.find({ type_of_food: { $in: ["Pizza", "Chinese"]}}).pretty(); ]]
 
 **_Update_**
 
