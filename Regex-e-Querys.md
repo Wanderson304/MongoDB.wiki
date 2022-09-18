@@ -50,6 +50,7 @@ Conta a quantidade de rating que é < ou =   2 <br>
 [[ db.restaurants.find({rating: { $lte: 2}}).count() ]]
 
 Selecionar os type_of_food (Tipos de comida) que seja um dos: "Pizza" ou "China" [[ Usando IN ]]<br>
+Exibir qualquer um ou todos os itens que estiver na lista
 [[ db.restaurants.find({ type_of_food: { $in: ["Pizza", "Chinese"]}}).pretty(); ]]
 
 **_Update_**
