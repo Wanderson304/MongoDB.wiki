@@ -32,6 +32,17 @@ Selecionar todos os livros que tem mais que 300 Pgs e que é da categoria Micros
 Selecionar todos os livros que sejam do autor "Bret Updegraff" ou que sejam da categoria "Mobile" (Usando OR)<br> 
 [[ db.books.find({ $or: [{authors: "Bret Updegraff"}, {categories: "Mobile"}]}); ]]
 
+_Exemplos com o banco Restalrants _<br>
+
+Encontrar um restaurantes onde a nota é igual a 5 <br>
+[[ db.restaurantes.findOne({ rating: { $eq: 5 }}) ]]
+
+Encontrar um restaurantes onde a nota é > 5 ou = 5 <br>
+[[ db.restaurantes.findOne({ rating: { $gte: 5 }}) ]] 
+
+selecionar onde o type_of_food seja igual a "Breakfast" e rating >= 3 [[ Usando AND ]] 
+db.restaurants.find({ type_of_food: "Breakfast", rating: { $gte: 3}}).pretty()
+
 **_Update_**
 
 Atualizar o número de pages do livro onde o id é igual a 314, para 1000 Pgs. (Usando Update) <br>
