@@ -58,6 +58,10 @@ db.restaurants.findOne({ rating: { $ne: 5}});
 
 Selecionar todos os itens que o [[rating]] é diferente de 5 <br>
 db.restaurants.find({ rating: { $ne: 5}});
+
+Selecionar todos os itens que o [[ type_of_food ]] é diferente de [[ Chinese ]] <br>
+db.restaurants.find({ type_of_food: { $ne: "Chinese"}});
+
  
 
 **_Update_**
