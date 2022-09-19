@@ -53,6 +53,13 @@ Selecionar os type_of_food (Tipos de comida) que seja um dos: "Pizza" ou "China"
 Exibir qualquer um ou todos os itens que estiver na lista
 [[ db.restaurants.find({ type_of_food: { $in: ["Pizza", "Chinese"]}}).pretty(); ]]
 
+Selecionar um itens que o [[rating]] é diferente de 5 <br>
+db.restaurants.findOne({ rating: { $ne: 5}});
+
+Selecionar todos os itens que o [[rating]] é diferente de 5 <br>
+db.restaurants.find({ rating: { $ne: 5}});
+ 
+
 **_Update_**
 
 Atualizar o número de pages do livro onde o id é igual a 314, para 1000 Pgs. (Usando Update) <br>
