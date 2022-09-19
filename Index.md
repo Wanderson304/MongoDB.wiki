@@ -3,6 +3,7 @@
 [Doc Index](https://www.mongodb.com/docs/manual/indexes/) <br>
 
 [Índices no MongoDB](https://www.youtube.com/watch?v=0ht9g3XExTQ) <br>
+[Operador $text](https://www.udemy.com/course/mongodb-do-basico-ao-avancado-c-mongoose-e-projetos/learn/lecture/26517446#questions) <br>
 [MongoDB Indexes - The Recipe behind Fast Query - How to Create Indexes and the B-Tree Data Structure](https://www.youtube.com/watch?v=IHQeDEn38BQ) <br>
 [MongoDB Indexing ](https://www.youtube.com/watch?v=EtL_DSeWW8Y&list=PLWkguCWKqN9Pokkb0tDgwYxo2vNuc8iFT) <br>
 [Curso MongoDB - Índices](https://www.youtube.com/watch?v=K2Ib9DM-5qg) <br>
