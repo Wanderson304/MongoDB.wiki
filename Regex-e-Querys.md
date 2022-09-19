@@ -64,7 +64,9 @@ Selecionar todos os itens que o [[ type_of_food ]] é diferente de [[ Chinese ]]
 Excluí da consulta todos os [[type_of_food ]] que é igual a Chines <br>
 db.restaurants.find({ type_of_food: { $ne: "Chinese"}});
 
- 
+Selecionar todos os itens onde existe o campo [[ high_score ]]<br>
+Pode ser aplicando por Ex: se esite campo [[ Número, Nome, Idade, Idioma Etc ... ]] <br>
+db.restaurants.find({high_score: {$exists: true}});  
 
 **_Update_**
 
