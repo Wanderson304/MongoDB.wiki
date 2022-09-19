@@ -66,7 +66,17 @@ db.restaurants.find({ type_of_food: { $ne: "Chinese"}});
 
 Selecionar todos os itens onde existe o campo [[ high_score ]]<br>
 Pode ser aplicando por Ex: se esite campo [[ Número, Nome, Idade, Idioma Etc ... ]] <br>
-db.restaurants.find({high_score: {$exists: true}});  
+db.restaurants.find({high_score: {$exists: true}}); 
+
+Usar o operador $text para realizar pesquisa em umcampo especifico <br>
+
+ 1º - Cria-se um index em um campo especifico. No examplo abaixo vamos criar no campo [[ name ]] de cada documento <br> 
+
+ db.restaurants.createIndex( {  name: "text" } );
+
+ Em seguida pode usar o idex criado para realizar uma pesquisa no campo nome:
+
+ db.restaurants.find({ $text: {$search: "pizza"}});
 
 **_Update_**
 
