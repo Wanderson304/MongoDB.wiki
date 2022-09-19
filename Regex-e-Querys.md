@@ -68,7 +68,7 @@ Selecionar todos os itens onde existe o campo [[ high_score ]]<br>
 Pode ser aplicando por Ex: se esite campo [[ Número, Nome, Idade, Idioma Etc ... ]] <br>
 db.restaurants.find({high_score: {$exists: true}}); 
 
-Usar o operador $text para realizar pesquisa em umcampo especifico <br>
+Usar o operador $text para realizar pesquisa em umcampo especifico - [[ Usando LIKE ]]<br>
 
  1º - Cria-se um index em um campo especifico. No examplo abaixo vamos criar no campo [[ name ]] de cada documento <br> 
 
