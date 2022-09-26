@@ -1,6 +1,11 @@
 **Relacionamento**
 
+[Doc Relacionamento MongoDB](https://www.mongodb.com/docs/manual/applications/data-models-relationships/) <br>
+
 [MongoDB: como relacionar dados](https://medium.com/@thaisdalencar/mongodb-como-relacionar-dados-3e6e8f136590) <br>
+[Relacionamento em MOngoDB](https://www.udemy.com/course/mongodb-do-basico-ao-avancado-c-mongoose-e-projetos/learn/lecture/26546582#questions) - TOP <br>
+
+Associado a []() <br> 
 
 **Outros**
 
