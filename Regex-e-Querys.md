@@ -109,6 +109,7 @@ vai ser inserido em todos os documentos da collection <br>
 **_Delete_**
 
 [Deletar Itens duplicados](https://stackoverflow.com/questions/14184099/fastest-way-to-remove-duplicate-documents-in-mongodb) <br>
+[Remover um objecto dentro de um array mongodb](https://pt.stackoverflow.com/questions/227585/remover-um-objecto-dentro-de-um-array-mongodb) <br>
 
 Deletar/excluir um item usando o id <br>
 [[ db.books.deleteOne({_id: 20}); ]]
