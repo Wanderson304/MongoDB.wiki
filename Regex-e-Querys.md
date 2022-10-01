@@ -133,8 +133,11 @@ Selecionar array de documentos. O resultado será positivo somente se todos os i
 [[ db.produtos.find({ "variacoes" : { cor:  "Azul", "tamanho" : "M", "qtd" : 25 }}).pretty() ]]
 
 Operadores com array de documentos <br>
+Selecionar quais itens tem a quantidade maior que 30 <br>
+[[ db.produtos.find({"variacoes.qtd" : { $gt: 30}}) ]]
 
-?????
+Selecionar quais item a cor é [[ Azul ]] <br>
+[[ db.produtos.find({"variacoes.cor" : "Azul"}) ]] 
 
 **_Update_**
 
