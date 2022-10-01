@@ -112,8 +112,11 @@ Selecionar todos os alunos que a nota em Matemática é igual a 6 <br>
 Selecionar todos os alunos que 6, 8 ou ambos - [[ Usando IN ]]<br>
 [[ db.alunos.find({matematica: {$in: [6,8]}}); ]]
 
-Selecionar um array do os itens exato ou seja selecionar o Array onde as 4 notas seja 8, 8, 9, 7. Todos os critérios dentro do array devem ser correspondidos, caso contrario nada será retornado <br>
+Selecionar um array com os itens exato ou seja selecionar o Array onde as 4 notas seja 8, 8, 9, 7. Todos os critérios dentro do array devem ser correspondidos, caso contrario nada será retornado <br>
 [[ db.alunos.find({ matematica: [8, 8, 9, 7] }) ]]
+
+Selecionar um array com os itens parciais, ou seja buscar um array que contenha [[ 8 ]] e [[ 7 ]] <br>
+[[ db.alunos.find({ matematica: { $all: [8, 7]}}); ]]
 
 **_Update_**
 
