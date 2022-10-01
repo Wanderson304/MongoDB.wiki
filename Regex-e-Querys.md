@@ -80,7 +80,7 @@ Usar o operador $text para realizar pesquisa em umcampo especifico - [[ Usando L
 
 **_Select avançado - consultas embedded_**
 
-_Aqui usamos a collection pessoas da base serializandoselect_
+_Aqui usamos a collection pessoas da base masterselect_
 
 Selecionar todas as pessoas onde a cor dos olhos é igual a [[ "castanhos" ]] <br>
 [[ db.pessoas.find({ "caracteristicas.cor_dos_olhos": "castanhos" }); ]] 
