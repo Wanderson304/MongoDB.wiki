@@ -85,6 +85,19 @@ _Aqui usamos a collection pessoas da base masterselect_
 Selecionar todas as pessoas onde a cor dos olhos é igual a [[ "castanhos" ]] <br>
 [[ db.pessoas.find({ "caracteristicas.cor_dos_olhos": "castanhos" }); ]] 
 
+Selecionar todas as pessoas onde a idade é maior que 20 <br>
+[[ db.pessoas.find({ "caracteristicas.idade":{$gt: 20}}); ]] 
+
+Selecionar todas as pessoas onde a idade é maior ou igual a 20 <br>
+[[ db.pessoas.find({ "caracteristicas.idade":{$gte: 20}}); ]]
+
+Selecionar todas as pessoas onde a idade é menor que 28 <br>
+[[ db.pessoas.find({ "caracteristicas.idade":{$lt: 25}}); ]]  
+
+Selecionar todas as pessoas onde a cor dos olhos seja [[Verde]] ou [[Azuis" ou o quanto correpodenrem aos critérios dentro das chaves <br>
+Caso não tenha a cor [[ Azuis ]] ele vai retornar [[ Verdes ]] ou vice e versa. Caso não atenda nenhum dos critérios então nada será retornado <br>
+[[ db.pessoas.find({ "caracteristicas.cor_dos_olhos":{$in:["Verde","Verdes", "Azuis"]}}).pretty() ]]
+
 **_Update_**
 
 Atualizar o número de pages do livro onde o id é igual a 314, para 1000 Pgs. (Usando Update) <br>
