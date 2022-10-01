@@ -78,7 +78,7 @@ Usar o operador $text para realizar pesquisa em umcampo especifico - [[ Usando L
 
  [[ db.restaurants.find({ $text: {$search: "pizza"}}); ]]
 
-**_Select avançado_**
+**_Select avançado - consultas embedded_**
 
 _Aqui usamos a collection pessoas da base serializandoselect_
 
