@@ -78,7 +78,7 @@ Usar o operador $text para realizar pesquisa em umcampo especifico - [[ Usando L
 
  [[ db.restaurants.find({ $text: {$search: "pizza"}}); ]]
 
-**_Select avançado - consultas embedded_**
+**_Select avançado - consultas embedded_** - [Saiba mais AQUI](https://www.udemy.com/course/mongodb-do-basico-ao-avancado-c-mongoose-e-projetos/learn/lecture/26560514?start=15#questions) <br>
 
 _Aqui usamos a collection pessoas da base masterselect_
 
@@ -116,7 +116,10 @@ Selecionar um array com os itens exato ou seja selecionar o Array onde as 4 nota
 [[ db.alunos.find({ matematica: [8, 8, 9, 7] }) ]]
 
 Selecionar um array com os itens parciais, ou seja buscar um array que contenha [[ 8 ]] e [[ 7 ]] <br>
+Aqui a ordem dos itens não importa <br>
 [[ db.alunos.find({ matematica: { $all: [8, 7]}}); ]]
+
+
 
 **_Update_**
 
