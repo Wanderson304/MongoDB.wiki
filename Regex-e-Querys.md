@@ -95,8 +95,12 @@ Selecionar todas as pessoas onde a idade é menor que 28 <br>
 [[ db.pessoas.find({ "caracteristicas.idade":{$lt: 25}}); ]]  
 
 Selecionar todas as pessoas onde a cor dos olhos seja [[Verde]] ou [[Azuis" ou o quanto correpodenrem aos critérios dentro das chaves <br>
-Caso não tenha a cor [[ Azuis ]] ele vai retornar [[ Verdes ]] ou vice e versa. Caso não atenda nenhum dos critérios então nada será retornado <br>
+Caso não tenha a cor [[ Azuis ]] ele vai retornar [[ Verdes ]] ou vice e versa. Caso não atenda nenhum dos critérios então nada será retornado. Aqui temos o resultado positivo se pelo menos um dos critérios for atendido - [[ Usando IN ]]<br>
 [[ db.pessoas.find({ "caracteristicas.cor_dos_olhos":{$in:["Verde","Verdes", "Azuis"]}}).pretty() ]]
+
+Selecionar todas as pessoas onde o peso seja [[ 80jk ]]  ou [[ 92kg ]] e a idade maior que 20 <br>
+Aqui temos o resultado positivo somente se os dois criterios forem atendindos - [[ Usando AND]]<br>
+[[ db.pessoas.find({ "caracteristicas.peso":{$in:["80kg", "92kg"]}, "caracteristicas.idade" : { $gt: 20}}) ]] 
 
 **_Update_**
 
