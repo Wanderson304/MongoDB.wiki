@@ -102,6 +102,19 @@ Selecionar todas as pessoas onde o peso seja [[ 80jk ]]  ou [[ 92kg ]] e a idade
 Aqui temos o resultado positivo somente se os dois criterios forem atendindos - [[ Usando AND]]<br>
 [[ db.pessoas.find({ "caracteristicas.peso":{$in:["80kg", "92kg"]}, "caracteristicas.idade" : { $gt: 20}}) ]] 
 
+Selecionar um Intem especifico dentro de um Array <br>
+
+_Usando a colletion alunos_
+
+Selecionar todos os alunos que a nota em Matemática é igual a 6 <br>
+[[ db.alunos.find({matematica: 6}); ]] 
+
+Selecionar todos os alunos que 6, 8 ou ambos - [[ Usando IN ]]<br>
+[[ db.alunos.find({matematica: {$in: [6,8]}}); ]]
+
+Selecionar um array do os itens exato ou seja selecionar o Array onde as 4 notas seja 8, 8, 9, 7. Todos os critérios dentro do array devem ser correspondidos, caso contrario nada será retornado <br>
+[[ db.alunos.find({ matematica: [8, 8, 9, 7] }) ]]
+
 **_Update_**
 
 Atualizar o número de pages do livro onde o id é igual a 314, para 1000 Pgs. (Usando Update) <br>
