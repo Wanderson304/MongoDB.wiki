@@ -13,7 +13,7 @@
 
 **Outros**
 
-**_Consultas_**
+**_Select_**
 
 _Os comandos abaixo usam a base de dados books e a collection books <br>
 
@@ -54,29 +54,31 @@ Exibir qualquer um ou todos os itens que estiver na lista
 [[ db.restaurants.find({ type_of_food: { $in: ["Pizza", "Chinese"]}}).pretty(); ]]
 
 Selecionar um itens que o [[rating]] é diferente de 5 <br>
-db.restaurants.findOne({ rating: { $ne: 5}});
+[[ db.restaurants.findOne({ rating: { $ne: 5}}); ]]
 
 Selecionar todos os itens que o [[rating]] é diferente de 5 <br>
 Excluí da consulta todos os [[ rating ]] que é igual a 5 <br>
-db.restaurants.find({ rating: { $ne: 5}});
+[[ db.restaurants.find({ rating: { $ne: 5}}); ]]
 
 Selecionar todos os itens que o [[ type_of_food ]] é diferente de [[ Chinese ]] <br>
 Excluí da consulta todos os [[type_of_food ]] que é igual a Chines <br>
-db.restaurants.find({ type_of_food: { $ne: "Chinese"}});
+[[ db.restaurants.find({ type_of_food: { $ne: "Chinese"}}); ]]
 
 Selecionar todos os itens onde existe o campo [[ high_score ]]<br>
 Pode ser aplicando por Ex: se esite campo [[ Número, Nome, Idade, Idioma Etc ... ]] <br>
-db.restaurants.find({high_score: {$exists: true}}); 
+[[ db.restaurants.find({high_score: {$exists: true}}); ]]
 
 Usar o operador $text para realizar pesquisa em umcampo especifico - [[ Usando LIKE ]]<br>
 
  1º - Cria-se um index em um campo especifico. No examplo abaixo vamos criar no campo [[ name ]] de cada documento <br> 
 
- db.restaurants.createIndex( {  name: "text" } );
+ [[ db.restaurants.createIndex( {  name: "text" } ); ]]
 
  Em seguida pode usar o idex criado para realizar uma pesquisa no campo nome:
 
- db.restaurants.find({ $text: {$search: "pizza"}});
+ [[ db.restaurants.find({ $text: {$search: "pizza"}}); ]]
+
+
 
 **_Update_**
 
