@@ -119,7 +119,22 @@ Selecionar um array com os itens parciais, ou seja buscar um array que contenha 
 Aqui a ordem dos itens não importa <br>
 [[ db.alunos.find({ matematica: { $all: [8, 7]}}); ]]
 
+COnsultas pelo tamanho do Array. Encontrar Array pela quantidade de elementos <br>
+Selecionar todos os Arrays que tem 4 itens <br>
+[[ db.alunos.find({ matematica: { $size: 4}}); ]]
 
+COnsultas pelo tamanho do Array. Encontrar Array pela quantidade de elementos <br>
+Selecionar todos os Arrays que tem 2 itens <br>
+[[ db.alunos.find({ matematica: { $size: 2}}); ]] 
+
+_Usando a colletion produtos_
+
+Selecionar array de documentos. O resultado será positivo somente se todos os itens da consulta forem encontrados <br>
+[[ db.produtos.find({ "variacoes" : { cor:  "Azul", "tamanho" : "M", "qtd" : 25 }}).pretty() ]]
+
+Operadores com array de documentos <br>
+
+?????
 
 **_Update_**
 
