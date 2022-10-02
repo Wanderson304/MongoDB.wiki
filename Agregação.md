@@ -11,5 +11,7 @@
 **Outros**
 
 [MongoDB Aggregation Framework an Overview](https://mydbops.wordpress.com/2019/03/30/mongodb-aggregation-framework-an-overview/) <br>
+[MongoDB Aggregation Framework Basics— Part 1](https://medium.com/my-journey-to-software-architecture/mongodb-aggregation-framework-part-1-2f1c0db05bd6) <br>
+[MongoDB Aggregation Framework Basics— Part 1](https://medium.com/my-journey-to-software-architecture/mongodb-aggregation-framework-basics-part-2-631ebf58f65d) <br>
 []() <br>
 []() <br>
