@@ -179,8 +179,8 @@ Removendo campos especificos <br>
 Na consulta abaixo os campos [[ altura e cor_dos_olhos ]] não serão retornados, pois o retorno <br>
 desses campos estão desligados nos comandos: [[ altura:0 e  cor_dos_olhos:0 ]] <br>
 No 1º par de chaves entende que todos os campos devem ser retornados na consulta, no segundo par de chaves excluí os campos que <br>
-não devem ser retornados na consulta <br>
-[[ db.pessoas.find({}, {altura: 0, cor_dos_olhos: 0 }) ]]<br>
+não devem ser retornados na consulta. A ação pode ser aplicada em um ou vários campos <br>
+[[ db.pessoas.find({}, {altura: 0, "caracteristicas.cor_dos_olhos": 0 }) ]]<br>
 
 **_Update_**
 
