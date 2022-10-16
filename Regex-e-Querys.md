@@ -149,12 +149,23 @@ db.produtos.find({ variacoes: { $elemMatch: { tamanho: {$lt: 38}, qtd: {$gt: 30}
 
 Filtrando campos de embedded. Determinar quais campos a consulta vai retornar <br>
 
+Exemplo de um Documento pessoal <br>
+
+ "_id" : ObjectId("6337b4ca2d7ac0717a1ebc19"), <br>
+  ........"nome" : "Carla", <br>
+  ........"caracteristicas" : { <br>
+  .............."peso" : "72kg", <br>
+  .............."alttura" : "1.72m", <br>
+  .............."cor_dos_olhos" : "castanhos", <br>
+  .............."idade" : 19 <br>
+
 Retornando apenas o campo [[ nome ]] e [[ idade ]] de todos os documentos. A idade de dentro do subdocumento [[ caracteristicas ]] é retornada <br>
 devido ao filtro feiro no comando [[ "caracteristicas.idade" ]]. Isso pode ser feitos para os demais campos do documento <br>
 [[ db.pessoas.find({}, { nome: 1, "caracteristicas.idade": 1 }) ]]
 
 Retornando apenas o campo [[ nome ]], [[ idade ]] e [[ peso ]] <br>
 [[ db.pessoas.find({}, { nome: 1, "caracteristicas.idade": 1, "caracteristicas.peso": 1 }) ]]
+
 
 
 **_Update_**
