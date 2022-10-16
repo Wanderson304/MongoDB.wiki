@@ -147,6 +147,16 @@ a consulta seja mais personalizada. <br>
 Outro exemplo usando $elemMatch: <br>
 db.produtos.find({ variacoes: { $elemMatch: { tamanho: {$lt: 38}, qtd: {$gt: 30} }}})
 
+Filtrando campos de embedded. Determinar quais campos a consulta vai retornar <br>
+
+Retornando apenas o campo [[ nome ]] e [[ idade ]] de todos os documentos. A idade de dentro do subdocumento [[ caracteristicas ]] é retornada <br>
+devido ao filtro feiro no comando [[ "caracteristicas.idade" ]]. Isso pode ser feitos para os demais campos do documento <br>
+[[ db.pessoas.find({}, { nome: 1, "caracteristicas.idade": 1 }) ]]
+
+Retornando apenas o campo [[ nome ]], [[ idade ]] e [[ peso ]] <br>
+[[ db.pessoas.find({}, { nome: 1, "caracteristicas.idade": 1, "caracteristicas.peso": 1 }) ]]
+
+
 **_Update_**
 
 Atualizar o número de pages do livro onde o id é igual a 314, para 1000 Pgs. (Usando Update) <br>
