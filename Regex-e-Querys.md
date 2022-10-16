@@ -164,8 +164,12 @@ devido ao filtro feiro no comando [[ "caracteristicas.idade" ]]. Isso pode ser f
 [[ db.pessoas.find({}, { nome: 1, "caracteristicas.idade": 1 }) ]]
 
 Retornando apenas o campo [[ nome ]], [[ idade ]] e [[ peso ]] <br>
-[[ db.pessoas.find({}, { nome: 1, "caracteristicas.idade": 1, "caracteristicas.peso": 1 }) ]]
+[[ db.pessoas.find({}, { nome: 1, "caracteristicas.idade": 1, "caracteristicas.peso": 1 }) ]] <br>
 
+Removendo _id do retorno da consulta <br>
+
+Na consulta abaixo o _id: não será retorno pois estar desligado  no comando [[ _id: 0 ]] <br>
+db.pessoas.find({}, {_id: 0, nome: 1, idade: 1}) <br>
 
 
 **_Update_**
