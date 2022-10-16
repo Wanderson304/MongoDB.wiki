@@ -139,6 +139,9 @@ Selecionar quais itens tem a quantidade maior que 30 <br>
 Selecionar quais item a cor é [[ Azul ]] <br>
 [[ db.produtos.find({"variacoes.cor" : "Azul"}) ]] 
 
+Usando $elemMatch para realizar buscas customizadas 
+[[ db.produtos.find({ variacoes: { $elemMatch: { tamanho: {$gt: 40}, cor: "Azul" }}}).pretty() ]] <br>
+
 **_Update_**
 
 Atualizar o número de pages do livro onde o id é igual a 314, para 1000 Pgs. (Usando Update) <br>
