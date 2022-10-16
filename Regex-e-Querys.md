@@ -139,8 +139,13 @@ Selecionar quais itens tem a quantidade maior que 30 <br>
 Selecionar quais item a cor é [[ Azul ]] <br>
 [[ db.produtos.find({"variacoes.cor" : "Azul"}) ]] 
 
-Usando $elemMatch para realizar buscas customizadas 
+Usando $elemMatch para realizar buscas customizadas. na consultas abaixo usamos dois argumentos: <br>
+[[ tamanho: {$gt: 40} ]] e [[ cor: "Azul" ]] porém podemos adicionais mais argumentos, isso faz com que  <br>
+a consulta seja mais personalizada. <br>
 [[ db.produtos.find({ variacoes: { $elemMatch: { tamanho: {$gt: 40}, cor: "Azul" }}}).pretty() ]] <br>
+
+Outro exemplo usando $elemMatch: <br>
+db.produtos.find({ variacoes: { $elemMatch: { tamanho: {$lt: 38}, qtd: {$gt: 30} }}})
 
 **_Update_**
 
