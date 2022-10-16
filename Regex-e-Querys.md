@@ -172,8 +172,15 @@ Na consulta abaixo o _id: não será retorno pois estar desligado  no comando [[
 db.pessoas.find({}, {_id: 0, nome: 1, idade: 1}) <br>
 
 Retornar todos os campos, menos o _id: <br>
-db.pessoas({}, {_id: 0}) <br>
+[[ db.pessoas({}, {_id: 0}) ]] <br>
 
+Removendo campos especificos <br>
+
+Na consulta abaixo os campos [[ altura e cor_dos_olhos ]] não serão retornados, pois o retorno <br>
+desses campos estão desligados nos comandos: [[ altura:0 e  cor_dos_olhos:0 ]] <br>
+No 1º par de chaves entende que todos os campos devem ser retornados na consulta, no segundo par de chaves excluí os campos que <br>
+não devem ser retornados na consulta <br>
+[[ db.pessoas.find({}, {altura: 0, cor_dos_olhos: 0 }) ]]<br>
 
 **_Update_**
 
