@@ -147,7 +147,7 @@ a consulta seja mais personalizada. <br>
 Outro exemplo usando $elemMatch: <br>
 db.produtos.find({ variacoes: { $elemMatch: { tamanho: {$lt: 38}, qtd: {$gt: 30} }}})
 
-Filtrando campos de embedded. Determinar quais campos a consulta vai retornar <br>
+Filtrando campos de embedded. Determinar quais campos a consulta vai retornar [[ Consultando um documento dentro de outro documento ]]  <br>
 
 Exemplo de um Documento pessoal <br>
 
@@ -170,6 +170,9 @@ Removendo _id do retorno da consulta <br>
 
 Na consulta abaixo o _id: não será retorno pois estar desligado  no comando [[ _id: 0 ]] <br>
 db.pessoas.find({}, {_id: 0, nome: 1, idade: 1}) <br>
+
+Retornar todos os campos, menos o _id: <br>
+db.pessoas({}, {_id: 0}) <br>
 
 
 **_Update_**
