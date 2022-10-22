@@ -127,6 +127,9 @@ COnsultas pelo tamanho do Array. Encontrar Array pela quantidade de elementos <b
 Selecionar todos os Arrays que tem 2 itens <br>
 [[ db.alunos.find({ matematica: { $size: 2}}); ]] 
 
+selecionar documento onde a materia de quimica tenha duas notas <br>
+[[ db.alunos.find( {quimica: {$size: 2}} ) ]] 
+
 _Usando a colletion produtos_
 
 Selecionar array de documentos. O resultado será positivo somente se todos os itens da consulta forem encontrados <br>
@@ -174,7 +177,7 @@ db.pessoas.find({}, {_id: 0, nome: 1, idade: 1}) <br>
 Retornar todos os campos, menos o _id: <br>
 [[ db.pessoas({}, {_id: 0}) ]] <br>
 
-Removendo campos especificos <br>
+Removendo campos específicos <br>
 
 Na consulta abaixo os campos [[ altura e cor_dos_olhos ]] não serão retornados, pois o retorno <br>
 desses campos estão desligados nos comandos: [[ altura:0 e  cor_dos_olhos:0 ]] <br>
@@ -209,6 +212,18 @@ Inserir/atualizar o campo atualizado:true, em todos os documentos da coleção (
 Se não realizar o filtro no primeiro par de chaves significa que tudoque estar dentro do segundo par de chaves <br>
 vai ser inserido em todos os documentos da collection <br>
 [[ db.books.updateMany({}, { $set: {atualizado: true } }); ]]
+
+Usando a collection alunos <br>
+
+Atualizando todos os documentos onde a matéria seja química <br>
+[[ db.alunos.updateMany( {}, {$set: {quimica: [1, 2, 3, 4]}} ) ]] <br>
+
+Atualizandoa materia de quimica onde o aluno é [[ Josias ]] <br>
+Caso o campo [[ Quimica não exista ]] ele será criado <br>
+[[ db.alunos.insertOne( {nome: 'Josias', quimica: [1, 20} ) ]] <br>
+
+Inserir a Flag ?? nos documentos onde a a Materia de quimica tenha apenas duas Notas <br>
+[[ db.alunos.update( {quimica: {$size: 2}}, {$set: {falta_provas:true}}) ]] 
 
 **_Delete_**
 
