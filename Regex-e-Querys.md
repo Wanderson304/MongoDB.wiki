@@ -213,7 +213,7 @@ Se não realizar o filtro no primeiro par de chaves significa que tudoque estar 
 vai ser inserido em todos os documentos da collection <br>
 [[ db.books.updateMany({}, { $set: {atualizado: true } }); ]]
 
-Usando a collection alunos <br>
+_Usando a collection alunos_ <br>
 
 Atualizando todos os documentos onde a matéria seja química <br>
 [[ db.alunos.updateMany( {}, {$set: {quimica: [1, 2, 3, 4]}} ) ]] <br>
@@ -228,12 +228,31 @@ Inserir a Flag ?? nos documentos onde a a Materia de quimica tenha apenas duas N
 _Usando a collection blog_ 
 
 Atualizar / adicionar 2 ao total do [[ postCount ]] que já existe. Esse tipo de atualização pode aumenta ou diminuir usando [[ + ]] ou [[ - ] <br>
-[[ db.blog.update({ author: "Matheus Battisti" }, { $inc: { postCount: 2 } }) ]] 
+[[ db.blog.update({ author: "Matheus Battisti" }, { $inc: { postCount: 2 } }) ]] <br>
 
 Atualizar / diminuir 2 ao total do [[ postCount ]] que já existe. Esse tipo de atualização pode diminuir  ou aumenta  usando [[ + ]] ou [[ - ] <br>
-[[ db.blog.update({ author: "Matheus Battisti" }, { $inc: { postCount: -2 } }) ]] 
+[[ db.blog.update({ author: "Matheus Battisti" }, { $inc: { postCount: -2 } }) ]] <br>
 
+Atualizar / zerar um ou mais campos de [[ um ]] documento. Aqui o campo [[ postCount ]] do author [[ Maicon Santos ]] será zerado <br>
+[[ db.blog.updateOne( { author: "Maicon Santos"}, { $min: { postCount: 0} }); ]] <br>
 
+Atualizar / zerar um ou mais campos de [[ todos ]] os documento. Aqui o campo [[ postCount ]] do author [[ Maicon Santos ]] será zerado <br>
+[[ db.blog.update( {}, { $min: { postCount: 0} }); ]] <br>
+
+Atualizando / definindo um ou mais campos de [[ um ]] documento. Aqui definimos o valor de [[ 250 ]] para o campo [[ maxPosts ]] <br>
+[[ db.blog.updateOne({ author: "Matheus Battisti"}, {$max: { maxPosts: 250 }}); ]] <br>
+
+Atualizando / definindo um ou mais campos de [[ todos ]] os documento. Aqui definimos o valor de [[ 250 ]] para o campo [[ maxPosts ]] em todos os <br>  
+documentos da collection [[ blog ]] <br>
+[[ db.blog.update({}, {$max: { maxPosts: 250 }}); ]] <br>
+
+Atualizar / Renomear o nome de um campo em [[ um ]] documento. O campo [[ author ]] será alterado para   <br>
+[[ author_fullname ]] no documento onde o [[ author ]] é igual a [[ Matheus Battisti ]] <br>
+[[ db.blog.updateMany({author: "Matheus Battisti"}, { $rename: { author: "author_fullname" }}) ; ]] <br>
+
+Atualizar / Renomear o nome de um campo em todos os documentos. O campo [[ author ]] será alterado para   <br>
+[[ author_fullname ]] em todos os documentos da collection<br>
+[[ db.blog.updateMany({}, { $rename: { author: "author_fullname" }}) ; ]] <br>
 
 **_Delete_**
 
