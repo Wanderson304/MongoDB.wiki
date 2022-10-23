@@ -254,6 +254,12 @@ Atualizar / Renomear o nome de um campo em todos os documentos. O campo [[ autho
 [[ author_fullname ]] em todos os documentos da collection<br>
 [[ db.blog.updateMany({}, { $rename: { author: "author_fullname" }}) ; ]] <br>
 
+Atualizar / Remover um campo em todos os documentos. O campo [[ active ]] será removido de todos os documentos da collection<br>
+[[  db.blog.updateMany({}, {$unset: { active: "" }}) ]] <br>
+
+Atualizar / Remover um campo de um documento. O campo [[ active ]] será removido do documento onde  o [[ author ]] é igual a [[ Matheus Battisti ]] <br>
+[[  db.blog.updateOne({author_fullname: "Matheus Battisti"}, {$unset: { active: "" }}) ]] <br>
+
 **_Delete_**
 
 [Deletar Itens duplicados](https://stackoverflow.com/questions/14184099/fastest-way-to-remove-duplicate-documents-in-mongodb) <br>
