@@ -223,7 +223,17 @@ Caso o campo [[ Quimica não exista ]] ele será criado <br>
 [[ db.alunos.insertOne( {nome: 'Josias', quimica: [1, 20} ) ]] <br>
 
 Inserir a Flag ?? nos documentos onde a a Materia de quimica tenha apenas duas Notas <br>
-[[ db.alunos.update( {quimica: {$size: 2}}, {$set: {falta_provas:true}}) ]] 
+[[ db.alunos.update( {quimica: {$size: 2}}, {$set: {falta_provas:true}}) ]]
+
+_Usando a collection blog_ 
+
+Atualizar / adicionar 2 ao total do [[ postCount ]] que já existe. Esse tipo de atualização pode aumenta ou diminuir usando [[ + ]] ou [[ - ] <br>
+[[ db.blog.update({ author: "Matheus Battisti" }, { $inc: { postCount: 2 } }) ]] 
+
+Atualizar / diminuir 2 ao total do [[ postCount ]] que já existe. Esse tipo de atualização pode diminuir  ou aumenta  usando [[ + ]] ou [[ - ] <br>
+[[ db.blog.update({ author: "Matheus Battisti" }, { $inc: { postCount: -2 } }) ]] 
+
+
 
 **_Delete_**
 
