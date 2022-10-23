@@ -237,18 +237,18 @@ Atualizar / zerar um ou mais campos de [[ um ]] documento. Aqui o campo [[ postC
 [[ db.blog.updateOne( { author: "Maicon Santos"}, { $min: { postCount: 0} }); ]] <br>
 
 Atualizar / zerar um ou mais campos de [[ todos ]] os documento. Aqui o campo [[ postCount ]] do author [[ Maicon Santos ]] será zerado <br>
-[[ db.blog.update( {}, { $min: { postCount: 0} }); ]] <br>
+[[ db.blog.updateMany( {}, { $min: { postCount: 0} }); ]] <br>
 
 Atualizando / definindo um ou mais campos de [[ um ]] documento. Aqui definimos o valor de [[ 250 ]] para o campo [[ maxPosts ]] <br>
 [[ db.blog.updateOne({ author: "Matheus Battisti"}, {$max: { maxPosts: 250 }}); ]] <br>
 
 Atualizando / definindo um ou mais campos de [[ todos ]] os documento. Aqui definimos o valor de [[ 250 ]] para o campo [[ maxPosts ]] em todos os <br>  
 documentos da collection [[ blog ]] <br>
-[[ db.blog.update({}, {$max: { maxPosts: 250 }}); ]] <br>
+[[ db.blog.updateMany({}, {$max: { maxPosts: 250 }}); ]] <br>
 
 Atualizar / Renomear o nome de um campo em [[ um ]] documento. O campo [[ author ]] será alterado para   <br>
 [[ author_fullname ]] no documento onde o [[ author ]] é igual a [[ Matheus Battisti ]] <br>
-[[ db.blog.updateMany({author: "Matheus Battisti"}, { $rename: { author: "author_fullname" }}) ; ]] <br>
+[[ db.blog.updateOne({author: "Matheus Battisti"}, { $rename: { author: "author_teste" }}) ; ]] <br>
 
 Atualizar / Renomear o nome de um campo em todos os documentos. O campo [[ author ]] será alterado para   <br>
 [[ author_fullname ]] em todos os documentos da collection<br>
