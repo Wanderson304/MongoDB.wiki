@@ -20,6 +20,11 @@ _RockMongo_
 [RockMongo] <br>
 [Download](https://ostechnix.com/rockmongo-graphical-mongodb-administration-tool/) <br>
 
+_Mongosh_
+
+[MOngosh](https://www.mongodb.com/docs/mongodb-shell/) - [[Usado para administrar Mongo Atlas via CLI]]<br>
+[Doc MongoDB Shell (mongosh)](https://www.mongodb.com/docs/mongodb-shell/) <br>
+
 **Modelagem**
 
 [???]() <br>
@@ -41,4 +46,3 @@ _RockMongo_
 [Database design tools](https://dbmstools.com/categories/database-design-tools/mongodb) <br>
 [Top 7 MongoDB Schema Designer and ERD Designer Tools in 2022](https://hevodata.com/learn/mongodb-schema-designer/) <br>
 [Moon Modeler](https://www.datensen.com/mongodb-design-tool.html) <br>
-[MOngosh](https://www.mongodb.com/docs/mongodb-shell/) - [[Usado para administrar Mongo Atlas via CLI]]<br>
