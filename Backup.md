@@ -16,4 +16,5 @@
 [Dum e Restore](https://www.udemy.com/course/mongodb-do-basico-ao-avancado-c-mongoose-e-projetos/learn/practice/1302072/instructor-solution#questions) - [[TOP]]<br>
 [How to restore the dump into your running mongodb](https://stackoverflow.com/questions/18931668/how-to-restore-the-dump-into-your-running-mongodb) - [[TOP]] <br>
 [Usando o mongorestore para restaurar backups do MongoDB](https://www.bmc.com/blogs/mongodb-mongorestore/) - [[TOP]]<br>
+[Automatically backup a MongoDB database to S3 using mongoexport with query](https://gist.github.com/mvladk/6026822ba8c9a0c8c0ef92e1f827defa) <br>
 
