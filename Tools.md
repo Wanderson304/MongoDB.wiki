@@ -41,4 +41,4 @@ _RockMongo_
 [Database design tools](https://dbmstools.com/categories/database-design-tools/mongodb) <br>
 [Top 7 MongoDB Schema Designer and ERD Designer Tools in 2022](https://hevodata.com/learn/mongodb-schema-designer/) <br>
 [Moon Modeler](https://www.datensen.com/mongodb-design-tool.html) <br>
-
+[MOngosh](https://www.mongodb.com/docs/mongodb-shell/) - [[Usado para administrar Mongo Atlas via CLI]]<br>
