@@ -17,4 +17,4 @@
 [How to restore the dump into your running mongodb](https://stackoverflow.com/questions/18931668/how-to-restore-the-dump-into-your-running-mongodb) - [[TOP]] <br>
 [Usando o mongorestore para restaurar backups do MongoDB](https://www.bmc.com/blogs/mongodb-mongorestore/) - [[TOP]]<br>
 [Automatically backup a MongoDB database to S3 using mongoexport with query](https://gist.github.com/mvladk/6026822ba8c9a0c8c0ef92e1f827defa) <br>
-
+[Backing up MongoDB on AWS Ec2 to S3](https://bansalnagesh.medium.com/backing-up-mongodb-on-aws-ec2-to-s3-b045b5727fd6) <br>
