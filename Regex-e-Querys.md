@@ -260,6 +260,13 @@ Atualizar / Remover um campo em todos os documentos. O campo [[ active ]] será 
 Atualizar / Remover um campo de um documento. O campo [[ active ]] será removido do documento onde  o [[ author ]] é igual a [[ Matheus Battisti ]] <br>
 [[  db.blog.updateOne({author_fullname: "Matheus Battisti"}, {$unset: { active: "" }}) ]] <br>
 
+Atualizar um documento apenas com um item que não existe, caso ja exista o item, ele não será alterado <br>
+Abaixo estamos isnerindo 2 itens [[ PHP ]] e [[ Vue ]] porém apenas [[ Vue ]] será adicionado pois [[ PHP ]] ja existe no documento <br>
+Essa ação vala para qualquer item que já exista dentro do documento <br>
+[[ db.blog.updateOne({ author_fullname: "Matheus Battisti"}, { $addToSet: { categories: { $each: ["PHP", "Vue"]}} }); ]]  <br>
+
+
+
 **_Delete_**
 
 [Deletar Itens duplicados](https://stackoverflow.com/questions/14184099/fastest-way-to-remove-duplicate-documents-in-mongodb) <br>
