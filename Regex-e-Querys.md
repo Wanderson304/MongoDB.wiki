@@ -279,8 +279,11 @@ Adicionando itens em um [[ array ]] <br>
 Inserir um item na lista do [[ array ]] [[ categories ]] <br>
 db.blog.updateOne({ author_fullname: "Matheus Battisti"}, { $push: {categories: "Linux"}}) <br>
 
-Inserir vários itens na lista do [[ array ]] [[ categories ]] <br>
-db.blog.updateOne({ author_fullname: "Matheus Battisti"}, { $push: {categories: ["Linux", "Windows", "Mac"] }}) <br>
+Inserir vários itens na lista do [[ array ]] [[ categories ]] onde o [[ author_fullname ]] é igual a [[ Matheus Battisti ]]  <br>
+db.blog.updateMany({ author_fullname: "Matheus Battisti"}, { $push: {categories: { $each: ["Linux", "Windows", "Mac"] }}}) <br>
+
+Inserirndo vários itens em todos os documdntos da collections [[ blog ]] <br>
+db.blog.updateMany({}, { $push: {categories: { $each: ["HTML", "CSS"] }}}) <br>
 
 **_Delete_**
 
