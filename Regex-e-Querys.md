@@ -268,6 +268,16 @@ Essa ação vale para qualquer item que já exista dentro do documento <br>
 Outro exemplo porém inserindo um item. [[ JAVA ]] será adicionado pois não existe no documento <br>
 [[ db.blog.updateOne({ author_fullname: "Matheus Battisti"}, { $addToSet: { categories: { $each: ["JAVA"]}} }); ]]  <br>
 
+Remover itens de um array <br>
+
+Remover o primeiro item do array [[ categories ]] <br>
+Esse remove sempre o 1º item do array, cuidado !
+[[ db.blog.updateOne({ author_fullname: "Matheus Battisti" }, { $pop: { categories: -1 }}) ]]
+
+Remover o último item do array [[ categories ]] <br>
+[[ db.blog.updateOne({ author_fullname: "Matheus Battisti" }, { $pop: { categories: 1 }}) ]]
+
+
 **_Delete_**
 
 [Deletar Itens duplicados](https://stackoverflow.com/questions/14184099/fastest-way-to-remove-duplicate-documents-in-mongodb) <br>
