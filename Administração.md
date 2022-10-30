@@ -8,3 +8,7 @@ Associado a [Tools](https://github.com/Wanderson304/MongoDB/wiki/Tools/_edit) <b
 **Outros**
 
 [Como gerenciar o serviço MongoDB](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-18-04-pt) <br>
+[Obtendo o tamanho dos bancos de dados e das collections no MongoDB](https://eduardolegatti.blogspot.com/2019/02/obtendo-o-tamanho-dos-bancos-de-dados-e.html) <br>
+
+
+
