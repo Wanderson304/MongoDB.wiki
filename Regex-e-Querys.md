@@ -271,8 +271,15 @@ Outro exemplo porém inserindo um item. [[ JAVA ]] será adicionado pois não ex
 Remover itens de um [[ array ]] <br>
 
 Remover o primeiro item do array [[ categories ]] <br>
+
 Esse remove sempre o 1º item do array, cuidado !
 [[ db.blog.updateOne({ author_fullname: "Matheus Battisti" }, { $pop: { categories: -1 }}) ]]
+
+Remover o último item do array [[ categories ]] <br>
+[[ db.blog.updateOne({ author_fullname: "Matheus Battisti" }, { $pop: { categories: 1 }}) ]]
+
+Remover o vários itens do array [[ categories ]] onde o [[ author_fullname ]] é igual a [[ Matheus Battisti ]]  <br><br>
+[[ db.blog.updateOne({ author_fullname: "Matheus Battisti" }, { $pullAll: { categories: ["Linux","Docker"]}}) ]]
 
 Adicionando itens em um [[ array ]] <br>
 
