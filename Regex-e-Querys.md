@@ -262,10 +262,11 @@ Atualizar / Remover um campo de um documento. O campo [[ active ]] será removid
 
 Atualizar um documento apenas com um item que não existe, caso ja exista o item, ele não será alterado <br>
 Abaixo estamos isnerindo 2 itens [[ PHP ]] e [[ Vue ]] porém apenas [[ Vue ]] será adicionado pois [[ PHP ]] ja existe no documento <br>
-Essa ação vala para qualquer item que já exista dentro do documento <br>
+Essa ação vale para qualquer item que já exista dentro do documento <br>
 [[ db.blog.updateOne({ author_fullname: "Matheus Battisti"}, { $addToSet: { categories: { $each: ["PHP", "Vue"]}} }); ]]  <br>
 
-
+Outro exemplo porém inserindo um item. [[ JAVA ]] será adicionado pois não existe no documento <br>
+[[ db.blog.updateOne({ author_fullname: "Matheus Battisti"}, { $addToSet: { categories: { $each: ["JAVA"]}} }); ]]  <br>
 
 **_Delete_**
 
