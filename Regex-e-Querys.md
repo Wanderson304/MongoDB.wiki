@@ -306,6 +306,8 @@ Deletar/excluir vários itens. Deletar todos os itens que pertence a categoria J
 Deletar/excluir todos os itens de uma collection <br>
 [[ db.books.deleteMany({}); ]]
 
+**Outros**
 
+[[Encontrando dados entre duas datas usando uma consulta nos gráficos do MongoDB](https://www.mongodb.com/community/forums/t/finding-data-between-two-dates-by-using-a-query-in-mongodb-charts/102506)](https://www.mongodb.com/community/forums/t/finding-data-between-two-dates-by-using-a-query-in-mongodb-charts/102506) <br> 
 
 
