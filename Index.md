@@ -11,3 +11,21 @@
 **Outros**
 
 [???]() <br>
+[???]() <br>
+
+**Comandos**
+
+Usando o banco [[ inspectionData ]] e colletion [[ inspections ]] <br.
+Criar um index  padrão <br>
+
+Criando um index no campo [[ certificate_number ]] <br>
+[[ db.inspection.createIndex({ certificate_number: 1}) ]] <br>
+
+Criando um Index em documentos [[ Embedded ]] <br>
+Aqui criamos um index no campo [[ City ]] que estar embedado no doc address ]] <br>
+db.inspection.createIndex({ "address.city": 1}); <br>
+
+Exibir todos os Index existentes de uma collection <br>
+
+
+
