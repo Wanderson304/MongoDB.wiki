@@ -26,6 +26,16 @@ Aqui criamos um index no campo [[ City ]] que estar embedado no doc address ]] <
 db.inspection.createIndex({ "address.city": 1}); <br>
 
 Exibir todos os Index existentes de uma collection <br>
+db.inspection.getIndexes() <br>
 
+Exibir todos os Index existentes de uma base de dados <br>
+
+    db.getCollectionNames().forEach(function(collection) { <br>
+
+    indexes = db[collection].getIndexes()  <br>
+    print("Indices de " + collection + ":");  <br>
+    printjson(indexes) <br>
+
+    }); <br>
 
 
