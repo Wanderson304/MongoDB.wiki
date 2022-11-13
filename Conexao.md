@@ -9,6 +9,6 @@
 [Permitir que outro servidores se conectem ao servido de Banco domMOngo](https://www.youtube.com/watch?v=8CQNKZucV_0) - [[Em 3:23:00]] <br>
 
 [[ Permirir conexão de fora do servidor do MongoDB ]] <br>
-- Libere a porta 27017 no fire do servidor local <br>
+- Libere a porta 27017 no firewall do servidor local <br>
 - Siga o tutotial abaixo <br>
 [How to Bind IP Address with Mongodb ubuntu 20.04 LTS](https://www.techbeginner.in/2021/05/how-to-bind-ip-address-with-mongodb.html) <br>
