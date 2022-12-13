@@ -10,8 +10,8 @@
 
 **Outros**
 
-[???]() <br>
-[???]() <br>
+[Full-text search](https://www.mongodb.com/docs/manual/reference/operator/query/text/) <br>
+[MongoDB – Entendendo full-text search](https://www.redspark.io/mongodb-entendendo-full-text-search/) <br>
 
 **Comandos**
 
