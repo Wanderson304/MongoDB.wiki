@@ -78,6 +78,8 @@ Usar o operador $text para realizar pesquisa em umcampo especifico - [[ Usando L
 
  [[ db.restaurants.find({ $text: {$search: "pizza"}}); ]]
 
+ [Para mais detalhes sobre $text clique AQUI](https://www.mongodb.com/docs/manual/reference/operator/query/text/) <br>
+
 **_Select avançado - consultas embedded_** - [Saiba mais AQUI](https://www.udemy.com/course/mongodb-do-basico-ao-avancado-c-mongoose-e-projetos/learn/lecture/26560514?start=15#questions) <br>
 
 _Aqui usamos a collection pessoas da base masterselect_
