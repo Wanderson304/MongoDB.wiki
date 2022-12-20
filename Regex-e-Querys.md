@@ -1,6 +1,7 @@
 **Regex**
 
 [Regex MongoDB](https://docs.mongodb.com/manual/reference/operator/query/regex/) <br>
+[Doc de consultas](https://www.mongodb.com/docs/manual/tutorial/query-documents/) <br>
 
 **Outros**
 
