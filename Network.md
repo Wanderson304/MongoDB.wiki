@@ -6,5 +6,10 @@
 
 Associado a [Conexão](https://github.com/Wanderson304/MongoDB/wiki/Conexao) <br>
 
+**Comandos**
+
+- Exibir as portas que o MongoDB está usando <br>
+  netstat -plant | grep mongod 
+
 **Outros**
 
