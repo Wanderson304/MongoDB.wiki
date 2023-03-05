@@ -12,3 +12,7 @@
 [Habilitando controle de acesso no MongoDB](https://www.linkedin.com/pulse/habilitando-controle-de-acesso-mongodb-tiago-silva/?articleId=6664631903968083968) <br>
 [How to manage users and authentication in MongoDB](https://www.mongodb.com/docs/manual/reference/method/passwordPrompt/) <br>
 [Create user adm](https://www.udemy.com/course/mongodb-essentials-m/learn/lecture/10098456#overview) <br>
+
+Acesso mal atual. User adm: <br>
+User: admin <br>
+Pass: securePassword <br>
