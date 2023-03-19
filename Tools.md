@@ -25,6 +25,11 @@ _Mongosh_
 [MOngosh](https://www.mongodb.com/docs/mongodb-shell/) - [[Usado para administrar Mongo Atlas via CLI]]<br>
 [Doc MongoDB Shell (mongosh)](https://www.mongodb.com/docs/mongodb-shell/) <br>
 
+_NoSQL Booster_
+
+[NoSQL Booster](https://nosqlbooster.com/)<br>
+[Download](https://nosqlbooster.com/downloads)<br>
+
 **Modelagem**
 
 [???]() <br>
