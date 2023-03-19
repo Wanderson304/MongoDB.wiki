@@ -30,6 +30,11 @@ _NoSQL Booster_
 [NoSQL Booster](https://nosqlbooster.com/)<br>
 [Download](https://nosqlbooster.com/downloads)<br>
 
+_NoSQL Manager_
+
+[NoSQL Manager](https://www.mongodbmanager.com/download) <br>
+[Download](https://www.mongodbmanager.com/download) <br>
+
 **Modelagem**
 
 [???]() <br>
