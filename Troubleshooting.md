@@ -4,5 +4,12 @@
 
 **Outros**
 
-Log de erros do Linux: /var/log/syslog <br>
-Log de erros do MongoDB: /var/log/mongodb
+- Local do Log de erros do Linux: <br>
+/var/log/syslog <br>
+
+- Local do Log de erros do MongoDB: <br>
+/var/log/mongodb
+
+- Exibir as 5 ultimas linhas do log de erros do mongodb <br>
+Após o número após o n determina a quantidade de linha que você pode vizualizar <br>
+tail -n 5 /var/log/mongodb/mongod.log
