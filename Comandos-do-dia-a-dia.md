@@ -32,7 +32,7 @@ Exibir o conteúdo de uma coleção<br>
 Exibir informações sobre o mongoDB instalado <br>
 -- db.serverBuildInfo() <br>
 
-Exibir versão do MongoDB instlado <br>
+Exibir versão do MongoDB instalado <br>
 -- mongod --version <br>
 
 Exibir versão do MongoDB Shell instlado <br>
