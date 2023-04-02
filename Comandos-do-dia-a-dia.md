@@ -6,6 +6,9 @@ Obs:<br>
 - Os colchetes não fazem parte do código.<br>
 - Os -- (Os traços iniciais não fazem parte do código)<br>
 
+Exibir ajuda sobre os comandos Shell do MongoDB <br>
+-- db.help() <br>
+
 Selecionar uma base de dados da instância<br>
 -- Use [Nome_da_base]
 
