@@ -29,3 +29,6 @@ Exibir as coleções de uma banco de dados<br>
 Exibir o conteúdo de uma coleção<br>
 -- db.[nome_da_coleção].find()
 
+Exibir informações sobre o mongoDB instalado <br>
+-- db.serverBuildInfo() 
+
