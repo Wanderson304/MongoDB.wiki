@@ -30,5 +30,13 @@ Exibir o conteúdo de uma coleção<br>
 -- db.[nome_da_coleção].find()
 
 Exibir informações sobre o mongoDB instalado <br>
--- db.serverBuildInfo() 
+-- db.serverBuildInfo() <br>
+
+Exibir versão do MongoDB instlado <br>
+-- mongod --version <br>
+
+Exibir versão do MongoDB Shell instlado <br>
+-- mongo --version 
+
+
 
