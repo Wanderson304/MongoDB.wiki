@@ -33,12 +33,12 @@ Exibir informações sobre o mongoDB instalado <br>
 -- db.serverBuildInfo() <br>
 
 Exibir versão do MongoDB instalado <br>
--- mongod --version <br>
+-- mongod --version <br> [[Executar fora do Shell]] <br>
 [[ou]] <br>
--- db.version()
+-- db.version() [[Executar dentro do Shell]] <br>
 
 Exibir versão do MongoDB Shell instlado <br>
--- mongo --version 
+-- mongo --version  <br>
 
 
 
