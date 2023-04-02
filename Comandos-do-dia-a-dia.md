@@ -34,6 +34,8 @@ Exibir informações sobre o mongoDB instalado <br>
 
 Exibir versão do MongoDB instalado <br>
 -- mongod --version <br>
+[[ou]] <br>
+-- db.version()
 
 Exibir versão do MongoDB Shell instlado <br>
 -- mongo --version 
