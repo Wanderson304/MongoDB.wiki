@@ -4,3 +4,4 @@
 [Mongod Service start exits with code 100](https://stackoverflow.com/questions/45691032/mongod-service-start-exits-with-code-100) <br>
 [Failed with result 'exit-code'](https://stackoverflow.com/questions/37565758/mongodb-not-working-on-ubuntu-mongod-service-failed-with-result-exit-code)
 [failed with result exit-code](https://stackoverflow.com/questions/60309575/mongodb-service-failed-with-result-exit-code) - Option II <br>
+[Error: couldn’t connect to server 127.0.0.1:27017](https://www.mongodb.com/community/forums/t/error-couldnt-connect-to-server-127-0-0-1-27017/705) - Option II <br>
