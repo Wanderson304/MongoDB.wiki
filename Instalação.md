@@ -8,6 +8,7 @@
 [Como instalar o MongoDB 4.4 no Ubuntu 18.04](https://tecadmin.net/install-mongodb-on-ubuntu/) - [[TOP]] <br>
 [How to install MongoDB on Ubuntu 20.04](https://linuxhint.com/install_mongodb_ubuntu_20_04/) <br>
 [MongoDB - Como Instalar no MacOS - Banco de Dados NoSQL](https://www.youtube.com/watch?v=da5f7619TNA) <br>
+[How to Install and Secure MongoDB on Oracle Linux 8](https://www.atlantic.net/dedicated-server-hosting/how-to-install-and-secure-mongodb-on-oracle-linux-8/) <br>
 
 **Desinstalação**
 
