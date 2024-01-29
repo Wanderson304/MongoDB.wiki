@@ -26,6 +26,8 @@ _Conhecimento requeridos_
 06 - [Replication](https://university.mongodb.com/exam/guide#replication) <br>
 07 - [Sharding](https://university.mongodb.com/exam/guide#sharding) <br>
 
+08 - [Trilha de Certificão](https://learn.mongodb.com/learn/learning-path/self-managed-database-administrator?learningPathId=a75bd099-8e4d-41c9-a1f3-2cd9b0460890) - [[Complete essa trilha e ganhe uma Certificação]]
+
 [[SEGUIR PARA O EXAME]]
 
 ============================================================================= <br>
