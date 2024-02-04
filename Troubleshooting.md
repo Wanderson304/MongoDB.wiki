@@ -1,6 +1,7 @@
 **Troubleshooting**
 
 [Doc MongoDB log](https://www.mongodb.com/docs/manual/reference/log-messages/) <br>
+[Doc Error Codes](https://www.mongodb.com/docs/manual/reference/error-codes/) <br>
 
 [How to Read MongoDB Log Error Messages](https://kb.objectrocket.com/mongo-db/how-to-read-mongodb-log-error-messages-430) <br>
 [Decoding the MongoDB Error Logs](https://severalnines.com/blog/decoding-mongodb-error-logs/) <br>
