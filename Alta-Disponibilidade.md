@@ -6,7 +6,7 @@
 [03 - Scalability and Resilience - Part 3: Scaling Horizontally with Sharding](https://www.youtube.com/watch?v=vWzo5BujXhY) <br>
 [04 - Scalability and Resilience - Part 4: Resharding and Renaming Shards](https://www.youtube.com/watch?v=xs1v4ZsyQxA) <br>
 
-Associado a [Replicação](https://github.com/Wanderson304/MongoDB/wiki/Replica%C3%A7%C3%A3o) <br>
+Associado a [Replicação](https://github.com/Wanderson304/MongoDB/wiki/Replica-Set-(Replica%C3%A7%C3%A3o)) <br>
 
 **Outros**
 
