@@ -15,6 +15,10 @@ _Studio 3T:_
 [Studio 3T](https://studio3t.com) <br>
 [Download](https://studio3t.com/download/) <br>
 
+[Knowledge base](https://studio3t.com/knowledge-base)<br>
+[Academy 3T](https://studio3t.com/academy) <br>
+[3T Community](https://community.studio3t.com/)
+
 _RockMongo_
 
 [RockMongo] <br>
