@@ -1,6 +1,7 @@
 **Modelagem**
 
 [Doc Modelagem MongoDB](https://www.mongodb.com/docs/manual/core/data-modeling-introduction/) <br>
+[Leitura Tecnica MongoDB Data Modeling Intro](https://learn.mongodb.com/courses/introduction-to-mongodb-data-modeling) - [[Maratonar]]<br>
 
 Associado a [Relacionamento](https://github.com/Wanderson304/MongoDB/wiki/Relacionamento/_edit) <br>
 
