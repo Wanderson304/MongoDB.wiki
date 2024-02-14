@@ -2,6 +2,7 @@
 
 [Doc Adm](https://docs.mongodb.com/manual/administration/) <br>
 [Doc Database tools](https://www.mongodb.com/docs/database-tools/installation/installation/) - [[Ferramentas de administração]]<br>
+[Doc Configuration File Options](https://www.mongodb.com/docs/manual/reference/configuration-options/#storage-options) - [[MUITO IMPORTANTE]] <br>
 
 Associado a [Tools](https://github.com/Wanderson304/MongoDB/wiki/Tools/_edit) <br>
 
