@@ -11,6 +11,7 @@
 [MongoDB - Documento de consulta](https://www.tutorialspoint.com/mongodb/mongodb_query_document.htm) <br>
 [MongoDB: Realizando Consultas](https://www.devmedia.com.br/mongodb-realizando-consultas/27791) <br>
 [CONSULTAS AVANÇADAS COM MONGODB](https://bognarjunior.wordpress.com/2015/05/18/consultas-avancadas-com-mongodb/) <br>
+[Recurso de consulta --Eval](https://pt.stackoverflow.com/questions/333057/criar-base-de-dados-e-usu%C3%A1rio-mongodb-via-shell) - [[TOP]]<br>
 
 **Outros**
 
