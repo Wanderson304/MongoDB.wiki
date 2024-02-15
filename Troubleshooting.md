@@ -7,7 +7,7 @@
 **Logs**
 
 [Como analisar e monitorar logs do MongoDB?](https://www.scaler.com/topics/mongodb-log/) <br>
-[]() <br>
+[How to Analyze MongoDB Logs for Troubleshooting](https://www.loggly.com/use-cases/how-to-analyze-mongodb-logs-for-troubleshooting/) <br>
 []() <br>
 []() <br>
 []() <br>
@@ -29,3 +29,7 @@ tail -n 5 /var/log/mongodb/mongod.log
 
 - Exibir as mensagens de log formatadas: <br>
 cat mongod.log | jq 
+
+- Exibir as mensagens de log formatadas e limitando a quantidade <br>
+ de linhas/erros que será exibido. troque -1 pelo numero de linhas que deseja que seja retornado <br>
+cat mongod.log | tail -1 | jq
