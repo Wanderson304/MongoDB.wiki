@@ -1,7 +1,16 @@
 **Troubleshooting**
 
 [Doc MongoDB log](https://www.mongodb.com/docs/manual/reference/log-messages/) <br>
+[Doc Log Messages](https://www.mongodb.com/docs/manual/reference/log-messages/) <br>
 [Doc Error Codes](https://www.mongodb.com/docs/manual/reference/error-codes/) <br>
+
+**Logs**
+
+[Como analisar e monitorar logs do MongoDB?](https://www.scaler.com/topics/mongodb-log/) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
 
 [How to Read MongoDB Log Error Messages](https://kb.objectrocket.com/mongo-db/how-to-read-mongodb-log-error-messages-430) <br>
 [Decoding the MongoDB Error Logs](https://severalnines.com/blog/decoding-mongodb-error-logs/) <br>
@@ -17,3 +26,6 @@
 - Exibir as 5 ultimas linhas do log de erros do mongodb <br>
 Após o número após o n determina a quantidade de linha que você pode vizualizar <br>
 tail -n 5 /var/log/mongodb/mongod.log
+
+- Exibir as mensagens de log formatadas: <br>
+cat mongod.log | jq 
