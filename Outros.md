@@ -12,7 +12,9 @@ crie um arquivo chamado  .mongoshrc.js, no home do atual <br>
 
 Adicone o seguinte código ao arquivo:
 
-prompt = () => { <br>
+Obs: remova os pontos de marcação <br>
+
+- prompt = () => { <br>
 
   - let returnString = ""; 
   - const dbName = db.getName();
