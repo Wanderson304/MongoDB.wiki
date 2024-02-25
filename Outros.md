@@ -8,9 +8,9 @@
 
 Exibir no cmd informações do banco banco conectado. <br>
 
-crie um arquivo chamado  .mongoshrc.js, no home do atual <br>
+crie um arquivo chamado  .mongoshrc.js, no home do  usuário atual <br>
 
-Adicone o seguinte código ao arquivo:
+Adicione o seguinte código ao arquivo:
 
 Obs: remova os pontos de marcação <br>
 
