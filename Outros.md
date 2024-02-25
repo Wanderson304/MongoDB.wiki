@@ -6,7 +6,7 @@
 [Deletar Itens duplicados](https://stackoverflow.com/questions/14184099/fastest-way-to-remove-duplicate-documents-in-mongodb) <br>
 
 
-Exibir no cmd infrimações do banco. <br>
+Exibir no cmd informações do banco banco conectado. <br>
 
 crie um arquivo chamado  .mongoshrc.js, no home do atual <br>
 
