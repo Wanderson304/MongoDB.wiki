@@ -1,6 +1,7 @@
 **Conexão**
 
 [Doc conexão]() <br>
+[Tipos de conexão no mongoDB](https://www.mongodb.com/docs/atlas/connect-to-database-deployment/) <br>
 
 **Outros**
 
