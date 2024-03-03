@@ -312,6 +312,8 @@ Deletar/excluir todos os itens de uma collection <br>
 
 **Outros**
 
-[[Encontrando dados entre duas datas usando uma consulta nos gráficos do MongoDB](https://www.mongodb.com/community/forums/t/finding-data-between-two-dates-by-using-a-query-in-mongodb-charts/102506)](https://www.mongodb.com/community/forums/t/finding-data-between-two-dates-by-using-a-query-in-mongodb-charts/102506) <br> 
+[Encontrando dados entre duas datas usando uma consulta nos gráficos do MongoDB](https://www.mongodb.com/community/forums/t/finding-data-between-two-dates-by-using-a-query-in-mongodb-charts/102506) <br>
+[$elemMatch (query)](https://www.mongodb.com/docs/manual/reference/operator/query/elemMatch/) - Consultas com vários parametros <br>
+
 
 
