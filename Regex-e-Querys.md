@@ -4,6 +4,7 @@
 [Doc de consultas](https://www.mongodb.com/docs/manual/tutorial/query-documents/) <br>
 
 Associado a [Operadores](https://github.com/Wanderson304/MongoDB/wiki/Operadores) <br>
+Associado a [Aggregation Framework](https://github.com/Wanderson304/MongoDB/wiki/1.8-Aggregation-Framework) <br>
 
 **Outros**
 
