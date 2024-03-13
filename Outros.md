@@ -4,7 +4,7 @@
 [Como criar e configurar um ambiente Cloud MongoDB | Meetup SaveinCloud](https://www.youtube.com/watch?v=oBEhDRzSaf0) <br>
 [Como criar conexão com o MongoDb Atlas ?](https://www.youtube.com/watch?v=A8Pk-lkwgaw) <br>
 [Deletar Itens duplicados](https://stackoverflow.com/questions/14184099/fastest-way-to-remove-duplicate-documents-in-mongodb) <br>
-
+[Saber tamanho da Base de Dados e das Collections](https://eduardolegatti.blogspot.com/2019/02/obtendo-o-tamanho-dos-bancos-de-dados-e.html) - [[TOP]] <br>
 
 Exibir no cmd informações do banco banco conectado. <br>
 
