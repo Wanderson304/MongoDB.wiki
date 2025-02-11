@@ -18,4 +18,5 @@
 **Outros**
 
 Comando de diagnostico pós instalação: mongo --eval 'db.runCommand({ connectionStatus: 1 })' <br>
+Na versão 8 do MongoBD, para acessar o console de administração cli, é preciso usar o comando [[mongosh]] <br>
 
