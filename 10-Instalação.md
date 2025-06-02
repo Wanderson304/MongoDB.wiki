@@ -24,3 +24,5 @@ Comando de diagnostico pós instalação:
 Na versão 8 do MongoBD, para acessar o console de administração cli, é preciso usar o comando 
 - [[mongosh]] 
 
+Arquivo de configuração mongoDB 8 
+- vim /etc/mongod.conf
