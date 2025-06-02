@@ -26,7 +26,7 @@ Após o número após o n determina a quantidade de linha que você pode vizuali
 tail -n 5 /var/log/mongodb/mongod.log
 
 - Exibir as mensagens de log formatadas: <br>
-cat mongod.log | jq 
+tail -n 5 /var/log/mongodb/mongod.log | jq
 
 - Exibir as mensagens de log formatadas e limitando a quantidade <br>
  de linhas/erros que será exibido. troque -1 pelo numero de linhas que deseja que seja retornado <br>
