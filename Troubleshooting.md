@@ -3,7 +3,7 @@
 [Doc MongoDB log](https://www.mongodb.com/docs/manual/reference/log-messages/) <br>
 [Doc Log Messages](https://www.mongodb.com/docs/manual/reference/log-messages/) <br>
 [Doc Error Codes](https://www.mongodb.com/docs/manual/reference/error-codes/) <br>
-[Doc Diagnostic Commands]() <br> - [[TOP]] <br>
+[Doc Diagnostic Commands]() - [[TOP]] <br>
 
 **Logs**
 
