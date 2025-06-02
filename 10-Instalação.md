@@ -10,6 +10,7 @@
 [MongoDB - Como Instalar no MacOS - Banco de Dados NoSQL](https://www.youtube.com/watch?v=da5f7619TNA) <br>
 [How to Install and Secure MongoDB on Oracle Linux 8](https://www.atlantic.net/dedicated-server-hosting/how-to-install-and-secure-mongodb-on-oracle-linux-8/) <br>
 [How to Install and Configure a MongoDB Server on CentOS 9 - 2024](https://reintech.io/blog/install-configure-mongodb-centos-9#google_vignette) <br>
+[Install MongoDB v8 Community Edition on Red Hat or CentOS](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-red-hat/#install-mongodb-community-edition-on-red-hat-or-centos) - [[2025]] <br>
 
 **Desinstalação**
 
