@@ -25,7 +25,7 @@
 Após o número após o n determina a quantidade de linha que você pode vizualizar <br>
 tail -n 5 /var/log/mongodb/mongod.log
 
-- Exibir as mensagens de log formatadas: <br>
+- Exibir as mensagens de log no formato .Json: <br>
 tail -n 5 /var/log/mongodb/mongod.log | jq
 
 - Exibir as mensagens de log formatadas e limitando a quantidade <br>
