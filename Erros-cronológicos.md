@@ -7,6 +7,8 @@
 [Error: couldn’t connect to server 127.0.0.1:27017](https://www.mongodb.com/community/forums/t/error-couldnt-connect-to-server-127-0-0-1-27017/705) - [[TOP]]<br>
 [Failed to unlink socket file","attr":{"path":"/tmp/mongodb-27017.sock","error":"Permission denied"}}](https://stackoverflow.com/questions/71400834/failed-to-unlink-socket-file-mongodb) <br>
 [Mongodb (code=exited, status=14) failed but not any clear errors](https://stackoverflow.com/questions/64608581/mongodb-code-exited-status-14-failed-but-not-any-clear-errors) - [[Mongo 8]] <br>
+[MongoNetworkError: connect ECONNREFUSED 127.0.0.1:27017
+](https://serverspace.us/support/help/how-to-solve-mongodb-error-connect-econnrefused/)
 
 Execute os comandos abaixo: <br>
 
